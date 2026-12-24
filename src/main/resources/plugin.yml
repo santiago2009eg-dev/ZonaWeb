@@ -1,0 +1,15 @@
+name: ZonaWeb
+version: '1.0'
+main: me.zonaweb.ZonaWeb
+api-version: '1.21'
+softdepend: [WorldGuard]
+commands:
+  zona:
+    description: Administrar zonas de telarañas y lana
+    usage: "/zona <pos1|pos2|crear|borrar|lista|limpiar>"
+    permission: zonaweb.admin
+permissions:
+  zonaweb.admin:
+    default: op
+  zonaweb.bypass:
+    default: false
